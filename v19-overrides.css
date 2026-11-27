@@ -1,0 +1,209 @@
+/* PHANTOMSPACE v19 — icon atlas, scene cleanup and differentiated surfaces.
+   Generated 3D icon artwork is shipped as individually optimized white PNG files. */
+:root{
+  --tone-violet:#2c203f;
+  --tone-sakura:#3a2235;
+  --tone-ocean:#172c39;
+  --tone-mint:#17342e;
+  --tone-indigo:#252b4b;
+  --tone-gold:#392e2a;
+}
+.ps-brand-img,.ps-nav-img,.ps-strip-img,.hero-capability-icon img,.journey-step-icon img,.v19-bento-art img,.v19-quick-actions button>img,.v16-stat-mark img{
+  object-fit:contain;display:block;flex:none;
+}
+.ps-brand-img{width:28px;height:28px}
+.ps-strip-img{width:29px;height:29px}
+.ps-nav-img{width:28px;height:28px;filter:drop-shadow(0 3px 8px rgba(220,211,255,.18))}
+.side-nav .nav-icon{width:34px;height:34px;border-radius:12px;overflow:visible}
+.side-nav .nav-icon::after{display:none}
+.side-nav button{min-height:51px}
+.hero-capability-icon{width:44px;height:44px;border-radius:14px}
+.hero-capability-icon img{width:40px;height:40px}
+.hero-capability-card:nth-child(1){background:linear-gradient(145deg,#352249,#20172d);border-color:rgba(195,153,255,.26)}
+.hero-capability-card:nth-child(2){background:linear-gradient(145deg,#243253,#182237);border-color:rgba(158,194,255,.24)}
+.hero-capability-card:nth-child(3){background:linear-gradient(145deg,#203f3a,#172923);border-color:rgba(148,237,208,.23)}
+.hero-capability-card:nth-child(1) .hero-capability-icon{background:#513764}
+.hero-capability-card:nth-child(2) .hero-capability-icon{background:#354a77}
+.hero-capability-card:nth-child(3) .hero-capability-icon{background:#27604f}
+.hero-capability-card{box-shadow:0 14px 35px rgba(0,0,0,.25)}
+.hero-capability-card:hover{border-color:rgba(255,255,255,.4);transform:translateY(-3px)}
+
+/* Launch journey: fixed composition, no text on top of its image. */
+.journey-v19{display:grid!important;grid-template-columns:245px minmax(0,1fr)!important;align-items:stretch;gap:0;border:1px solid rgba(180,152,231,.28);border-radius:28px;background:#1a1326;overflow:hidden}
+.journey-v19 .journey-choices{display:grid!important;grid-template-columns:1fr;align-content:center;gap:12px;min-width:0;padding:25px 15px;background:linear-gradient(155deg,#21172e,#171020);border-right:1px solid rgba(255,255,255,.08)}
+.journey-v19 .journey-step{min-height:92px!important;height:92px;display:flex;align-items:center;gap:10px;padding:11px!important;margin:0;border-radius:16px!important;border:1px solid rgba(187,161,232,.14);background:#271d34;box-shadow:none!important;transform:none!important}
+.journey-v19 .journey-step:hover,.journey-v19 .journey-step.is-selected{background:linear-gradient(125deg,#43305f,#302140);border-color:#9d7cc3;box-shadow:0 9px 20px rgba(0,0,0,.22)!important;transform:none!important}
+.journey-v19 .journey-step:nth-child(2):hover,.journey-v19 .journey-step:nth-child(2).is-selected{background:linear-gradient(125deg,#324669,#212b4c);border-color:#79a6e4}
+.journey-v19 .journey-step:nth-child(3):hover,.journey-v19 .journey-step:nth-child(3).is-selected{background:linear-gradient(125deg,#24544c,#1a3838);border-color:#76cbbd}
+.journey-v19 .journey-step:nth-child(4):hover,.journey-v19 .journey-step:nth-child(4).is-selected{background:linear-gradient(125deg,#663348,#412332);border-color:#e69bb5}
+.journey-v19 .journey-step-num{width:30px;height:30px;flex:0 0 30px;border-radius:10px;font-size:11px;border-color:rgba(255,255,255,.15)}
+.journey-v19 .journey-step-icon{width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;border-radius:13px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);box-shadow:none}
+.journey-v19 .journey-step-icon img{width:41px;height:41px}
+.journey-v19 .journey-step>span:nth-last-of-type(1){min-width:0;flex:1;text-align:left}
+.journey-v19 .journey-step strong{font-size:13px!important;white-space:normal}
+.journey-v19 .journey-step small{font-size:10px!important;line-height:1.4;white-space:normal}
+.journey-v19 .journey-step i{font-size:13px;color:#cab6e7}
+.journey-v19 .journey-stage{
+  box-sizing:border-box;display:grid!important;grid-template-columns:minmax(0,.98fr) minmax(240px,.84fr)!important;
+  align-items:center;gap:24px!important;height:550px!important;min-height:550px!important;
+  padding:30px!important;border:0!important;border-radius:0!important;overflow:hidden;
+  background:linear-gradient(130deg,#3a294b,#1e152c)!important;
+  transform:none!important;box-shadow:none!important;
+}
+.journey-v19 .journey-stage.journey-scene-1{background:linear-gradient(130deg,#273959,#172139)!important}
+.journey-v19 .journey-stage.journey-scene-2{background:linear-gradient(130deg,#21473e,#152c2c)!important}
+.journey-v19 .journey-stage.journey-scene-3{background:linear-gradient(130deg,#4b2638,#271525)!important}
+.journey-v19 .journey-stage::before{display:none}
+.journey-v19 .journey-stage-info{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-width:0;padding:0!important;position:relative;z-index:1;height:100%}
+.journey-v19 .journey-stage-meta{font-size:10px!important;font-weight:800;letter-spacing:.15em;color:#d8bfed}
+.journey-v19 .journey-stage h3{font:700 clamp(28px,2.7vw,43px)/1.1 var(--display)!important;letter-spacing:-.048em;min-height:0!important;max-width:15ch!important;margin:17px 0 12px!important;overflow-wrap:normal}
+.journey-v19 .journey-stage p{font-size:14px!important;line-height:1.72!important;min-height:0!important;max-width:40ch!important;margin:0 0 22px!important;color:#ddd2e8}
+.journey-v19 .journey-stage-tags{display:none!important}
+.journey-v19 .journey-stage-points{display:flex!important;flex-wrap:wrap;gap:8px!important;min-height:0!important;margin:0 0 19px!important}
+.journey-v19 .journey-stage-points span{min-height:30px!important;padding:7px 10px!important;font-size:10px!important;font-weight:650!important;background:rgba(255,255,255,.09)!important;border:1px solid rgba(255,255,255,.15)!important;color:#f6f2ff!important;white-space:normal}
+.journey-v19 .journey-stage-actions{display:flex;gap:10px;flex-wrap:wrap;margin:0!important;padding:0!important}
+.journey-v19 .journey-stage-actions .btn{font-size:11px;padding:12px 13px;min-height:42px;border-radius:13px}
+.journey-v19 .journey-visual{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;min-width:0;width:100%;height:100%;max-height:490px;overflow:hidden;padding:10px 10px 18px;border:1px solid rgba(255,255,255,.18);border-radius:26px;background:linear-gradient(145deg,rgba(12,10,19,.18),rgba(16,12,22,.4));box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+.journey-v19 .journey-visual-glow{position:absolute;left:10%;right:10%;top:7%;height:65%;background:radial-gradient(ellipse,rgba(219,197,255,.24),transparent 68%);pointer-events:none}
+.journey-v19 .journey-scene-1 .journey-visual-glow{background:radial-gradient(ellipse,rgba(158,198,255,.28),transparent 68%)}
+.journey-v19 .journey-scene-2 .journey-visual-glow{background:radial-gradient(ellipse,rgba(151,239,204,.24),transparent 68%)}
+.journey-v19 .journey-scene-3 .journey-visual-glow{background:radial-gradient(ellipse,rgba(249,169,196,.26),transparent 68%)}
+.journey-v19 .journey-illustration{display:block;position:relative;z-index:1;width:min(100%,294px);height:min(70%,310px);object-fit:contain;filter:drop-shadow(0 25px 30px rgba(0,0,0,.34));transition:transform .28s ease,opacity .18s ease}
+.journey-v19 .journey-visual:hover .journey-illustration{transform:translateY(-6px) scale(1.045)}
+.journey-v19 .journey-visual-caption{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;gap:6px;width:100%;padding:15px 15px;border:1px solid rgba(255,255,255,.12);border-radius:15px;background:rgba(15,12,24,.48);min-height:94px;overflow:hidden}
+.journey-v19 .journey-visual-caption strong{font-size:15px;color:#fff}
+.journey-v19 .journey-visual-caption span{font-size:11px;line-height:1.5;color:#d6c8de;max-width:30ch}
+/* remove obsolete float scenes and prevent the old global depth effect from twisting panels */
+.journey-v19 .journey-stage,.journey-v19 .journey-visual{perspective:none;transform-style:flat}
+
+/* Bento: actual generated assets and a separate rich palette for each card. */
+.v19-bento{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:none!important;gap:15px}
+.v19-bento .v16-bento-card{grid-column:auto!important;display:flex;flex-direction:column;min-height:340px!important;height:auto!important;padding:22px!important;border-radius:25px;border:1px solid rgba(255,255,255,.18)!important;position:relative;isolation:isolate;transform:none!important;overflow:hidden}
+.v19-bento .bento-launch{background:linear-gradient(145deg,#402b54,#23172d)!important}
+.v19-bento .bento-wallet{background:linear-gradient(145deg,#24564c,#15312f)!important}
+.v19-bento .bento-portfolio{background:linear-gradient(145deg,#4a2a44,#2a192e)!important}
+.v19-bento .bento-control{background:linear-gradient(145deg,#2e4168,#1b2745)!important}
+.v19-bento .bento-airdrop{background:linear-gradient(145deg,#533049,#2d1a33)!important}
+.v19-bento .bento-analytics{background:linear-gradient(145deg,#45402e,#2e2a22)!important}
+.v19-bento .v16-bento-card:hover{transform:translateY(-3px)!important;box-shadow:0 28px 56px rgba(0,0,0,.34)!important;border-color:rgba(255,255,255,.36)!important}
+.v19-bento .bento-top{z-index:2}
+.v19-bento .v19-bento-art{display:flex;align-items:center;justify-content:center;flex:1;min-height:165px;max-height:185px;margin:6px 0 9px;position:relative;overflow:hidden}
+.v19-bento .v19-bento-art::before{content:'';position:absolute;border-radius:50%;width:155px;height:155px;border:1px solid rgba(255,255,255,.14);background:radial-gradient(circle,rgba(255,255,255,.09),transparent 65%)}
+.v19-bento .v19-bento-art img{position:relative;z-index:1;width:165px;height:165px;filter:drop-shadow(0 22px 19px rgba(0,0,0,.2));transition:transform .3s ease}
+.v19-bento .v16-bento-card:hover .v19-bento-art img{transform:translateY(-9px) scale(1.09) rotate(-4deg)}
+.v19-bento .bento-copy{position:relative;z-index:2;max-width:none!important;margin-top:auto!important;gap:8px}
+.v19-bento .bento-copy>strong,.v19-bento .bento-launch .bento-copy>strong{font:700 24px/1.15 var(--display)!important;letter-spacing:-.04em}
+.v19-bento .bento-copy>small{font-size:12px;color:#e0d7e6;line-height:1.55}
+.v19-bento .bento-pill{color:#f4eaff;font-size:10px;letter-spacing:.1em}
+.v19-bento .v19-inline-count{font-size:13px;padding:2px 8px;border-radius:999px;background:rgba(255,255,255,.1);vertical-align:middle}
+
+/* The 4 bottom dashboard routes are no longer identical: each gets its own color and icon scale. */
+.v19-quick-actions{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.3fr;gap:14px;margin-top:18px}
+.v19-quick-actions button{min-height:148px!important;display:flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;padding:17px!important;border-radius:20px!important;border:1px solid rgba(255,255,255,.16)!important;text-align:left!important;position:relative;overflow:hidden;box-shadow:0 16px 35px rgba(0,0,0,.18)}
+.v19-quick-actions button:nth-child(1){background:linear-gradient(145deg,#432958,#291a37)!important}
+.v19-quick-actions button:nth-child(2){background:linear-gradient(145deg,#2d4270,#1d2b49)!important}
+.v19-quick-actions button:nth-child(3){background:linear-gradient(145deg,#513049,#301d36)!important}
+.v19-quick-actions button:nth-child(4){background:linear-gradient(145deg,#514437,#2e2c2c)!important}
+.v19-quick-actions button>img{width:74px!important;height:84px!important;filter:drop-shadow(0 10px 13px rgba(0,0,0,.22));transition:transform .28s ease}
+.v19-quick-actions button:hover{transform:translateY(-3px)!important;border-color:rgba(255,255,255,.35)!important}
+.v19-quick-actions button:hover>img{transform:translateY(-6px) rotate(-4deg) scale(1.08)}
+.v19-quick-actions button>span{display:grid;gap:7px;min-width:0;flex:1}
+.v19-quick-actions strong{color:#fff;font-size:14px!important;line-height:1.2}
+.v19-quick-actions small{font-size:10px!important;color:#d1c6d5!important;line-height:1.5!important}
+.v19-quick-actions i{position:absolute;right:15px;top:12px;color:#f0e5ff;font-size:16px}
+
+/* All key workspace sections have explicit colored rather than near-black surfaces. */
+.v16-dashboard-panel.v16-dashboard-activity{background:linear-gradient(150deg,#342746,#1e192b)!important;border-color:#6f547e!important}
+.v16-dashboard-panel.v16-readiness{background:linear-gradient(150deg,#273d4d,#1b2739)!important;border-color:#54738d!important}
+.v16-dashboard-stat:nth-child(1){background:linear-gradient(145deg,#412852,#251a32)!important;border-color:#76538b!important}
+.v16-dashboard-stat:nth-child(2){background:linear-gradient(145deg,#27496d,#182c48)!important;border-color:#4b75a0!important}
+.v16-dashboard-stat:nth-child(3){background:linear-gradient(145deg,#275047,#17322e)!important;border-color:#4e8d79!important}
+.v16-dashboard-stat:nth-child(4){background:linear-gradient(145deg,#573246,#2b1e31)!important;border-color:#996077!important}
+.v16-stat-mark img{width:42px;height:42px}
+.v16-onboarding{background:linear-gradient(145deg,#443252,#271d34)!important;border-color:#816092!important}
+.v16-dashboard-hero{background:linear-gradient(130deg,#302449,#19182f)!important}
+.v16-project-row{background:rgba(14,12,21,.3)!important;border-color:rgba(255,255,255,.12)!important}
+.v16-readiness-steps>div{background:rgba(15,18,27,.22)!important;border-color:rgba(201,219,239,.15)!important}
+/* Creator: a distinct theme for every step, while preserving field contrast. */
+.launch-shell{background:linear-gradient(150deg,#241c32,#171322)!important}
+.launch-form{background:linear-gradient(155deg,#2d2538,#1c1727)!important;border-color:#6d5881!important}
+.launch-shell:has(.launch-step-2.active) .launch-form{background:linear-gradient(155deg,#26344d,#181d32)!important;border-color:#516d9a!important}
+.launch-shell:has(.launch-step-3.active) .launch-form{background:linear-gradient(155deg,#37293e,#201924)!important;border-color:#80618e!important}
+.launch-shell:has(.launch-step-4.active) .launch-form{background:linear-gradient(155deg,#213e39,#172c2b)!important;border-color:#4c887b!important}
+.launch-shell:has(.launch-step-5.active) .launch-form{background:linear-gradient(155deg,#393047,#241e31)!important;border-color:#8b6e9d!important}
+.launch-shell:has(.launch-step-6.active) .launch-form{background:linear-gradient(155deg,#442b43,#261c32)!important;border-color:#a27393!important}
+.launch-field{background:rgba(12,10,19,.3)!important;border-color:rgba(224,202,255,.11)!important}
+.launch-permission{background:linear-gradient(135deg,#312638,#241b2b)!important}
+.launch-permission.revoked{background:linear-gradient(135deg,#513963,#382845)!important}
+.launch-mini-stats>div:nth-child(1){background:linear-gradient(150deg,#3d2c47,#251c33)!important}
+.launch-mini-stats>div:nth-child(2){background:linear-gradient(150deg,#243c4d,#1d2b3a)!important}
+.launch-mini-stats>div:nth-child(3){background:linear-gradient(150deg,#34493e,#1d302a)!important}
+.launch-preview{background:linear-gradient(155deg,#34274b,#1b1529)!important}
+.launch-step-badge img{width:27px;height:27px}
+.launch-stage-chip img{width:31px;height:31px}
+.launch-explain-icon img,.launch-check-icon img{width:31px;height:31px}
+.launch-finish-coin img{width:98px;height:98px;object-fit:contain}
+.launch-finish-coin{font-size:0;background:linear-gradient(135deg,#bfb0ec,#7b63b9)!important}
+/* Other workspace panels: icon and color accents without recoloring inputs. */
+.studio-content>.two-column>.panel:nth-child(1){background:linear-gradient(145deg,#30253c,#1d1628)!important;border-color:#655279!important}
+.studio-content>.two-column>.panel:nth-child(2){background:linear-gradient(145deg,#283c4e,#182737)!important;border-color:#58718b!important}
+.v16-projects-panel{background:linear-gradient(145deg,#2f243c,#20182a)!important}
+.token-tile-variant-1{background:linear-gradient(155deg,#32263f,#201827)!important}
+.token-tile-variant-2{background:linear-gradient(155deg,#254344,#182d31)!important}
+.token-tile-variant-3{background:linear-gradient(155deg,#443244,#281c2c)!important}
+
+/* Responsive: no image/text collision and no overflow on phones. */
+@media(max-width:1200px){
+ .journey-v19{grid-template-columns:205px minmax(0,1fr)!important}
+ .journey-v19 .journey-stage{padding:25px!important;gap:15px!important;grid-template-columns:minmax(0,1fr) minmax(210px,.74fr)!important}
+ .journey-v19 .journey-stage h3{font-size:clamp(27px,2.8vw,39px)!important}
+ .v19-quick-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:900px){
+ .journey-v19{grid-template-columns:1fr!important}
+ .journey-v19 .journey-choices{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px;padding:12px;border-right:0;border-bottom:1px solid rgba(255,255,255,.1)}
+ .journey-v19 .journey-step{height:auto;min-height:82px!important;flex-direction:column;justify-content:center;gap:3px;padding:9px!important}
+ .journey-v19 .journey-step-num,.journey-v19 .journey-step i{display:none}
+ .journey-v19 .journey-step-icon{height:35px;width:35px;flex-basis:35px}
+ .journey-v19 .journey-step-icon img{height:32px;width:32px}
+ .journey-v19 .journey-step>span:nth-last-of-type(1){width:100%;text-align:center}
+ .journey-v19 .journey-step small{display:none}
+ .journey-v19 .journey-stage{height:auto!important;min-height:440px!important;grid-template-columns:minmax(0,1fr) minmax(200px,.7fr)!important}
+ .v19-bento{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:640px){
+ .journey-v19 .journey-choices{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+ .journey-v19 .journey-stage{display:flex!important;flex-direction:column-reverse!important;height:auto!important;min-height:0!important;gap:17px!important;padding:18px!important}
+ .journey-v19 .journey-stage-info{height:auto!important;width:100%!important;justify-content:flex-start;align-items:flex-start;padding:0!important}
+ .journey-v19 .journey-stage h3{max-width:none!important;font-size:30px!important;margin:11px 0!important}
+ .journey-v19 .journey-stage p{font-size:12px!important;margin:0 0 14px!important}
+ .journey-v19 .journey-stage-points{margin:0 0 16px!important}
+ .journey-v19 .journey-stage-actions{width:100%;display:grid;grid-template-columns:1fr 1fr}
+ .journey-v19 .journey-stage-actions .btn{width:100%;min-width:0}
+ .journey-v19 .journey-visual{width:100%;height:230px!important;min-height:230px!important;max-height:230px!important;flex-direction:row;gap:10px;padding:10px}
+ .journey-v19 .journey-illustration{width:42%;height:200px}
+ .journey-v19 .journey-visual-caption{width:55%;min-height:120px;padding:11px}
+ .journey-v19 .journey-visual-caption strong{font-size:13px}.journey-v19 .journey-visual-caption span{font-size:10px}
+ .v19-bento{grid-template-columns:1fr!important}
+ .v19-bento .v16-bento-card{min-height:300px!important}
+ .v19-bento .v19-bento-art{min-height:125px;max-height:145px}
+ .v19-bento .v19-bento-art img{width:140px;height:140px}
+ .v19-quick-actions{grid-template-columns:1fr}
+ .v19-quick-actions button{min-height:112px!important}
+ .v19-quick-actions button>img{width:66px!important;height:66px!important}
+ .v16-dashboard-stat>strong{font-size:28px}
+}
+@media(prefers-reduced-motion:reduce){
+ .v19-bento .v16-bento-card:hover .v19-bento-art img,.journey-v19 .journey-visual:hover .journey-illustration,.v19-quick-actions button:hover>img{transform:none!important}
+}
+
+.hero-bottom-label span img{width:18px;height:18px;object-fit:contain;vertical-align:middle}
+.cta-decoration{right:6%!important;top:17%!important;font-size:0!important;transform:rotate(-12deg)!important;opacity:.27!important}
+.cta-decoration img{display:block;width:230px;height:230px;object-fit:contain}
+.ps-docs-brand-img{display:block;width:38px;height:38px;object-fit:contain}
+.settings-illustration img{width:118px;height:118px;object-fit:contain;display:block;margin:0 auto}
+.stat-icon img{width:34px;height:34px;object-fit:contain;display:block}
+.stats-grid .stat-card:nth-child(1){background:linear-gradient(145deg,#3c2b4b,#251a31)!important;border-color:#70578c!important}
+.stats-grid .stat-card:nth-child(2){background:linear-gradient(145deg,#2a4657,#1b2c3a)!important;border-color:#597d9c!important}
+.stats-grid .stat-card:nth-child(3){background:linear-gradient(145deg,#26493c,#182d29)!important;border-color:#568674!important}
+.stats-grid .stat-card:nth-child(4){background:linear-gradient(145deg,#4c3046,#2a1d34)!important;border-color:#89627d!important}

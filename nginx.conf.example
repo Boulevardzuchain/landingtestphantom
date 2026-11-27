@@ -1,0 +1,12 @@
+# Copy the location block into the server section for example.com.
+# Replace /var/www/phantomspace with the directory containing index.html.
+server {
+    listen 80;
+    server_name example.com www.example.com;
+    root /var/www/phantomspace;
+    index index.html;
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}
+# Add TLS via your hosting provider or ACME before production use.

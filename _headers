@@ -1,0 +1,7 @@
+# Netlify / Cloudflare Pages style headers; use at host configuration level.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Pbcx550ajnqdt09Vn7/MmrsufSGko0FnetomaAAJkQM='; script-src-attr 'unsafe-hashes' 'sha256-PyK0NSL3Mkh227BdSnf6mrLgbxilovnIho84TbN7vGw='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://api.devnet.solana.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'
